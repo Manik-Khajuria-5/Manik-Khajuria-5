@@ -43,38 +43,77 @@ Building backend systems, developer tools, and AI agents.
 
 ## Experience
 
-| Role | Organization | When | Work | Merged PRs |
-| :--- | :--- | :--- | :--- | ---: |
-| Software Developer | [KalamDB](https://github.com/kalamdb/KalamDB) | Nov 2026 - Present | Python SDK for a realtime SQL database written in Rust | [13](https://github.com/kalamdb/KalamDB/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
-| Software Developer, Google Summer of Code 2026 | [FOSSASIA](https://github.com/fossasia/visdom) | Mar 2026 - Present<br><sub>GSoC May - Nov</sub> | Visdom, the ML data visualization tool created by Facebook AI Research | [120+](https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
-| Software Engineer | K.R. Mangalam | Mar 2026 - Apr 2026 | Academic management system for students, courses and admins, built with Next.js, Drizzle ORM and Cloudflare R2 | - |
-| Open Source Developer | [Plone](https://github.com/plone) | Dec 2025 - Feb 2026 | Volto (React frontend) and plone.restapi | [19](https://github.com/search?q=org%3Aplone+is%3Apr+is%3Amerged+author%3AManik-Khajuria-5&type=pullrequests) |
+<table>
+<thead>
+<tr><th align="left">Role</th><th align="left">Organization</th><th align="left">When</th><th align="left">Work</th><th>Merged PRs</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Software Developer</td>
+<td><a href="https://github.com/kalamdb/KalamDB">KalamDB</a></td>
+<td>Nov&nbsp;2026&nbsp;&#8209;&nbsp;Present</td>
+<td>Building the Python SDK for a realtime SQL database written in Rust, and fixing bugs in its SQL parsing and admin UI</td>
+<td align="center"><a href="https://github.com/kalamdb/KalamDB/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5">13</a></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td>Software Developer, Google Summer of Code 2026</td>
+<td><a href="https://github.com/fossasia/visdom">FOSSASIA</a></td>
+<td>Apr&nbsp;2026&nbsp;&#8209;&nbsp;Present</td>
+<td>Performance, async I/O and experiment tracking for Visdom, the ML visualization tool created by Facebook AI Research (Meta)</td>
+<td align="center"><a href="https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5">120+</a></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td>Software Engineer</td>
+<td>K.R. Mangalam</td>
+<td>Mar&nbsp;2026&nbsp;&#8209;&nbsp;Apr&nbsp;2026</td>
+<td>Academic management system for students, courses and admins, using Next.js, Drizzle ORM and Cloudflare R2</td>
+<td align="center">-</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td>Open Source Developer</td>
+<td><a href="https://github.com/plone">Plone</a></td>
+<td>Dec&nbsp;2025&nbsp;&#8209;&nbsp;Feb&nbsp;2026</td>
+<td>Moved Volto components from React classes to functional components, plus fixes in plone.restapi</td>
+<td align="center"><a href="https://github.com/search?q=org%3Aplone+is%3Apr+is%3Amerged+author%3AManik-Khajuria-5&amp;type=pullrequests">19</a></td>
+</tr>
+</tbody>
+</table>
 
-### GSoC 2026: Performance Engineering on Visdom
+---
 
-Visdom did its disk work on the same thread that answered requests, so one person saving a large plot stalled everyone else. I moved that work off the main thread over 15 PRs, then built a benchmark harness and went after the slow CPU paths.
+## GSoC 2026: Performance Engineering on Visdom
 
-| Area | Speedup | What changed |
-| :--- | ---: | :--- |
-| Point validation | **475×** | Vectorized the per-point checks |
-| Logging metrics (4k steps) | **183×** | Loaded history lazily and batched writes |
-| Repeat run search | **36×** | Cached run metadata |
-| Live updates to 32 tabs | **14×** | Encoded each update once, not once per tab |
-| Importing Visdom | **11×** | Loaded PyTorch only when needed |
+Saving one large plot used to stall the server for everyone. I moved the disk work off the main thread over 15 PRs, then benchmarked the slow CPU paths and fixed them.
 
-I also built the hyperparameter table for comparing runs, added run search, and took the Python tests from 0 to 3,126.
+- **475x** faster point validation, by vectorizing the per-point checks
+- **183x** faster metric logging, by loading history lazily and batching writes
+- **36x** faster repeat searches, by caching run metadata
+- **14x** faster live updates to 32 tabs, by encoding each update once
+- **11x** faster import, by loading PyTorch only when needed
 
-[Full GSoC report](https://gist.github.com/Manik-Khajuria-5/234d41b76d3deb82b6dadc438cfbae04)
+I also built the hyperparameter table for comparing runs and took the Python tests from 0 to 3,126. Details are in the [full GSoC report](https://gist.github.com/Manik-Khajuria-5/234d41b76d3deb82b6dadc438cfbae04).
 
 ---
 
 ## Projects
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **[Crafter](https://github.com/Manik-Khajuria-5/Crafter)** | Describe an app and a group of agents builds it. Each agent works in its own git worktree, and the code is type-checked after every merge. | React, Elysia, Postgres, BullMQ, E2B |
-| **[Voxora](https://github.com/Manik-Khajuria-5/Voxora)** | Voice agents you can talk to in the browser or on a phone call. You can interrupt them, and they remember past conversations. | Next.js, Inngest, E2B |
-| **[Confluxio](https://github.com/Manik-Khajuria-5/Confluxio)** | Sends notifications through three priority queues, so urgent ones go first. Failed emails are retried with backoff. | Express, Bun, Redis Streams, BullMQ |
+### [Crafter](https://github.com/Manik-Khajuria-5/Crafter)
+
+Describe an app and a group of AI agents builds it. Each agent works in its own git worktree, the code is type-checked after every merge, and everything runs in an isolated sandbox.
+
+### [Voxora](https://github.com/Manik-Khajuria-5/Voxora)
+
+Voice agents you can talk to in the browser or on a phone call. You can interrupt them mid-sentence, and they remember past conversations.
+
+### [Confluxio](https://github.com/Manik-Khajuria-5/Confluxio)
+
+Notification service with three priority queues, so urgent messages go first. Failed emails are retried with backoff.
 
 ---
 
@@ -107,13 +146,5 @@ I also built the hyperparameter table for comparing runs, added run search, and 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Manik-Khajuria-5&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-<div align="center">
-
-*"Building useful software. Solving hard problems. Contributing to open source."*
 
 </div>
