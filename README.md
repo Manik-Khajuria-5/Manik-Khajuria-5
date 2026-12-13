@@ -21,7 +21,7 @@ Building backend systems, developer tools, and AI agents.
 
 ## About Me
 
-- Software Developer @ **FOSSASIA** and **KalamDB**, with **1 year of experience** shipping open-source software
+- Software Developer @ **FOSSASIA** and **KalamDB**, with **1 year of experience** shipping production code
 - Google Summer of Code 2026 Contributor @ **FOSSASIA**, working on **Visdom**, the data visualization tool created by **Facebook AI Research (FAIR)**
 - **150+ merged pull requests** and **85,000+ lines added** to open-source projects used in **production**
 - Comfortable with **System Design** and **Low-Level Design**, from storage abstractions to event-driven services
@@ -46,7 +46,7 @@ Building backend systems, developer tools, and AI agents.
 | Role | Organization | When | Work | Merged PRs |
 | :--- | :--- | :--- | :--- | ---: |
 | Software Developer | [KalamDB](https://github.com/kalamdb/KalamDB) | Nov 2026 - Present | Python SDK for a realtime SQL database written in Rust | [13](https://github.com/kalamdb/KalamDB/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
-| Software Developer, Google Summer of Code 2026 | [FOSSASIA](https://github.com/fossasia/visdom) | Mar 2026 - Nov 2026<br><sub>GSoC from May</sub> | Visdom, the ML data visualization tool created by Facebook AI Research | [120+](https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
+| Software Developer, Google Summer of Code 2026 | [FOSSASIA](https://github.com/fossasia/visdom) | Mar 2026 - Present<br><sub>GSoC May - Nov</sub> | Visdom, the ML data visualization tool created by Facebook AI Research | [120+](https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
 | Software Engineer | K.R. Mangalam | Mar 2026 - Apr 2026 | Academic management system for students, courses and admins, built with Next.js, Drizzle ORM and Cloudflare R2 | - |
 | Open Source Developer | [Plone](https://github.com/plone) | Dec 2025 - Feb 2026 | Volto (React frontend) and plone.restapi | [19](https://github.com/search?q=org%3Aplone+is%3Apr+is%3Amerged+author%3AManik-Khajuria-5&type=pullrequests) |
 
