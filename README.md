@@ -13,6 +13,7 @@ Building backend systems, developer tools, and AI agents.
 <a href="mailto:manik.khajuria491@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://codeforces.com/profile/Vasu_5"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 <a href="https://leetcode.com/u/Manik_khajuria_5/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://gist.github.com/Manik-Khajuria-5/234d41b76d3deb82b6dadc438cfbae04"><img src="https://img.shields.io/badge/GSoC_Report-181717?style=for-the-badge&logo=github&logoColor=white" alt="GSoC 2026 Report" /></a>
 
 </div>
 
@@ -21,11 +22,12 @@ Building backend systems, developer tools, and AI agents.
 ## About Me
 
 - Software Developer @ **FOSSASIA** and **KalamDB**, with **1 year of experience** shipping open-source software
-- Google Summer of Code 2026 Contributor @ **FOSSASIA**, working on **Visdom**
-- **150+ merged pull requests** across Visdom, Plone, and KalamDB
-- ICPC Asia West Regionalist 2026 and **Codeforces Expert** (1694)
+- Google Summer of Code 2026 Contributor @ **FOSSASIA**, working on **Visdom**, the data visualization tool created by **Facebook AI Research (FAIR)**
+- **150+ merged pull requests** and **85,000+ lines added** to open-source projects used in **production**
 - Comfortable with **System Design** and **Low-Level Design**, from storage abstractions to event-driven services
-- B.Sc. Computer Science @ **BITS Pilani** (2025 – 2029)
+- Strong interest in **Systems Engineering**, **Operating Systems**, and **Computer Networking**
+- B.Sc. Computer Science @ **BITS Pilani** (2025 - 2028)
+- Previously Civil Engineering @ **NIT Jalandhar** (2024 - 2025)
 
 ---
 
@@ -39,79 +41,51 @@ Building backend systems, developer tools, and AI agents.
 
 ---
 
-## Open Source
+## Experience
 
-| Role | Organization | Work | Merged PRs |
-| --- | --- | --- | --- |
-| Software Developer | [KalamDB](https://github.com/kalamdb/KalamDB) | Python SDK for a realtime SQL database written in Rust | [13](https://github.com/kalamdb/KalamDB/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
-| Google Summer of Code 2026 | [FOSSASIA](https://github.com/fossasia/visdom) | Visdom, a live visualization server for machine learning | [120+](https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
-| Contributor | [Plone](https://github.com/plone) | Volto (React frontend) and `plone.restapi` | [19](https://github.com/search?q=org%3Aplone+is%3Apr+is%3Amerged+author%3AManik-Khajuria-5&type=pullrequests) |
+| Role | Organization | When | Work | Merged PRs |
+| :--- | :--- | :--- | :--- | ---: |
+| Software Developer | [KalamDB](https://github.com/kalamdb/KalamDB) | Nov 2026 - Present | Python SDK for a realtime SQL database written in Rust | [13](https://github.com/kalamdb/KalamDB/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
+| Software Developer, Google Summer of Code 2026 | [FOSSASIA](https://github.com/fossasia/visdom) | Mar 2026 - Nov 2026<br><sub>GSoC from May</sub> | Visdom, the ML data visualization tool created by Facebook AI Research | [120+](https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5) |
+| Software Engineer | K.R. Mangalam | Mar 2026 - Apr 2026 | Academic management system for students, courses and admins, built with Next.js, Drizzle ORM and Cloudflare R2 | - |
+| Open Source Developer | [Plone](https://github.com/plone) | Dec 2025 - Feb 2026 | Volto (React frontend) and plone.restapi | [19](https://github.com/search?q=org%3Aplone+is%3Apr+is%3Amerged+author%3AManik-Khajuria-5&type=pullrequests) |
 
-### Google Summer of Code 2026: Visdom
+### GSoC 2026: Performance Engineering on Visdom
 
-I took Visdom from a plotting server to an experiment platform, with no new dependencies and no breaking API changes.
+Visdom did its disk work on the same thread that answered requests, so one person saving a large plot stalled everyone else. I moved that work off the main thread over 15 PRs, then built a benchmark harness and went after the slow CPU paths.
 
-- **Storage and search:** a pluggable `DataStore` layer and an injection-safe query parser for finding and comparing runs
-- **Experiment dashboard:** hyperparameter tracking with parallel coordinates, scatter matrix, and compare views
-- **Async I/O:** disk work moved off the event loop across 15 PRs, plus an `AsyncVisdom` client
+| Area | Speedup | What changed |
+| :--- | ---: | :--- |
+| Point validation | **475×** | Vectorized the per-point checks |
+| Logging metrics (4k steps) | **183×** | Loaded history lazily and batched writes |
+| Repeat run search | **36×** | Cached run metadata |
+| Live updates to 32 tabs | **14×** | Encoded each update once, not once per tab |
+| Importing Visdom | **11×** | Loaded PyTorch only when needed |
 
-| Metric | Before | After |
-| --- | --- | --- |
-| Backend tests in CI | 0 | **3,126** (84% coverage) |
-| Append to a 20k-point plot | 30.2 ms | **0.019 ms** |
-| `import visdom` | 1.96 s | **0.18 s** |
-| Client throughput | 198 plots/s | **410 plots/s** |
+I also built the hyperparameter table for comparing runs, added run search, and took the Python tests from 0 to 3,126.
 
-**[Read the full GSoC 2026 final report →](https://gist.github.com/Manik-Khajuria-5/234d41b76d3deb82b6dadc438cfbae04)**
+[Full GSoC report](https://gist.github.com/Manik-Khajuria-5/234d41b76d3deb82b6dadc438cfbae04)
 
 ---
 
-## Featured Projects
+## Projects
 
-### Crafter
-
-An AI app builder that turns a plain-language prompt into a working web app. Agents plan, write, and test the code in parallel inside isolated sandboxes, with a live preview. *(Private repository)*
-
-`TypeScript` `React` `Elysia` `PostgreSQL` `BullMQ` `E2B`
-
-### [Voxora](https://github.com/Manik-Khajuria-5/Voxora)
-
-A real-time voice AI agent platform for browser and phone, with streaming speech, interruptible conversations, multi-agent orchestration, and long-term memory.
-
-`TypeScript` `Next.js` `Inngest` `E2B`
-
-### [Confluxio](https://github.com/Manik-Khajuria-5/Confluxio)
-
-An event-driven notification service. Redis Streams feed BullMQ priority queues, and workers send email with retries, exponential backoff, and delivery tracking.
-
-`TypeScript` `Express` `Bun` `Redis` `BullMQ`
-
-### [Kodex](https://github.com/Manik-Khajuria-5/Kodex)
-
-A coding agent for the terminal that works with Gemini, OpenAI, or Claude.
-
-`TypeScript` `Bun` `LLM APIs`
-
-### [React-Mote](https://github.com/Manik-Khajuria-5/React-Mote)
-
-React's core rebuilt from scratch: virtual DOM, fibers, concurrent mode, and reconciliation.
-
-`TypeScript` `Bun`
-
-### [Rotos](https://github.com/Manik-Khajuria-5/Rotos)
-
-A Stack Overflow-style Q&A platform with voting, collections, global search, and AI-generated answers.
-
-`Next.js` `TypeScript` `MongoDB` `Clerk`
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[Crafter](https://github.com/Manik-Khajuria-5/Crafter)** | Describe an app and a group of agents builds it. Each agent works in its own git worktree, and the code is type-checked after every merge. | React, Elysia, Postgres, BullMQ, E2B |
+| **[Voxora](https://github.com/Manik-Khajuria-5/Voxora)** | Voice agents you can talk to in the browser or on a phone call. You can interrupt them, and they remember past conversations. | Next.js, Inngest, E2B |
+| **[Confluxio](https://github.com/Manik-Khajuria-5/Confluxio)** | Sends notifications through three priority queues, so urgent ones go first. Failed emails are retried with backoff. | Express, Bun, Redis Streams, BullMQ |
 
 ---
 
 ## Achievements
 
+- **Google Summer of Code 2026:** Completed with FOSSASIA, working on Visdom, created by Facebook AI Research (Meta) ([final report](https://gist.github.com/Manik-Khajuria-5/234d41b76d3deb82b6dadc438cfbae04))
 - **ICPC:** Asia West Regionalist 2026
 - **Codeforces:** Expert, rated 1694, with a best finish of Rank 148 in Round 1131 (Div. 3)
 - **Problem solving:** 2000+ DSA problems solved, including 588 on LeetCode (112 Hard)
 - **NDA SSB:** 3× Finalist
+- **JEE Main 2024:** Secured a seat at NIT Jalandhar
 - **IISER Aptitude Test 2024:** All India Rank 2000
 
 ---
@@ -119,9 +93,12 @@ A Stack Overflow-style Q&A platform with voting, collections, global search, and
 ## Engineering Focus
 
 - System Design and Low-Level Design
+- Systems engineering, Operating Systems, and Computer Networking
 - Backend engineering and event-driven architecture
 - Databases, storage, and performance
-- AI agents and developer tooling
+- AI agents: multi-agent orchestration, tool calling, MCP, and evals
+- RAG, embeddings, and vector search with pgvector
+- Outside engineering: digital marketing and SEO
 
 ---
 
