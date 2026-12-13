@@ -105,15 +105,15 @@ I also built the hyperparameter table for comparing runs and took the Python tes
 
 ### [Crafter](https://github.com/Manik-Khajuria-5/Crafter)
 
-Describe an app and a group of AI agents builds it. Each agent works in its own git worktree, the code is type-checked after every merge, and everything runs in an isolated sandbox.
+AI-powered app builder that turns natural language prompts into working web apps. An autonomous coding agent creates the project, writes the code, runs commands, and fixes errors.
 
 ### [Voxora](https://github.com/Manik-Khajuria-5/Voxora)
 
-Voice agents you can talk to in the browser or on a phone call. You can interrupt them mid-sentence, and they remember past conversations.
+Real-time voice AI agent platform for browser and phone, with streaming STT, LLM, and TTS, interruptible conversations, multi-agent orchestration, and long-term memory.
 
 ### [Confluxio](https://github.com/Manik-Khajuria-5/Confluxio)
 
-Notification service with three priority queues, so urgent messages go first. Failed emails are retried with backoff.
+Event-driven notification microservice built on Redis Streams and BullMQ priority queues. Workers send email via Resend with retries, backoff, and delivery tracking.
 
 ---
 
