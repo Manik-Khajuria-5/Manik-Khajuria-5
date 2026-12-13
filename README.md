@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Manik 👋
+# Hi, I'm Manik Khajuria 👋
 
 ### Software Engineer • GSoC '26 @ FOSSASIA • ICPC Asia West Regionalist '26 • Codeforces Expert
 
