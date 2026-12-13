@@ -26,6 +26,7 @@ Building backend systems, developer tools, and AI agents.
 - **150+ merged pull requests** and **85,000+ lines added** to open-source projects used in **production**
 - Comfortable with **System Design** and **Low-Level Design**, from storage abstractions to event-driven services
 - Strong interest in **Systems Engineering**, **Operating Systems**, and **Computer Networking**
+- **Competitive programmer:** Codeforces Expert (1694), ICPC Asia West Regionalist 2026, and 2000+ DSA problems solved
 - B.Sc. Computer Science @ **BITS Pilani** (2025 - 2028)
 - Previously Civil Engineering @ **NIT Jalandhar** (2024 - 2025)
 
@@ -132,6 +133,7 @@ Event-driven notification microservice built on Redis Streams and BullMQ priorit
 ## Engineering Focus
 
 - System Design and Low-Level Design
+- Competitive programming, data structures, and algorithms
 - Systems engineering, Operating Systems, and Computer Networking
 - Backend engineering and event-driven architecture
 - Databases, storage, and performance
