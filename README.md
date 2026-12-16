@@ -59,17 +59,13 @@ Building backend systems, developer tools, and AI agents.
 <td>Building the Python SDK for a realtime SQL database written in Rust, and fixing bugs in its SQL parsing and admin UI</td>
 <td align="center"><a href="https://github.com/kalamdb/KalamDB/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5">13</a></td>
 </tr>
-</tbody>
-<tbody>
 <tr>
-<td>Software Developer, Google Summer of Code 2026</td>
+<td>GSoC 2026 Developer</td>
 <td><a href="https://github.com/fossasia/visdom">FOSSASIA</a></td>
 <td>Apr&nbsp;2026&nbsp;&#8209;&nbsp;Present</td>
 <td>Performance, async I/O and experiment tracking for Visdom, the ML visualization tool created by Facebook AI Research (Meta)</td>
 <td align="center"><a href="https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5">120+</a></td>
 </tr>
-</tbody>
-<tbody>
 <tr>
 <td>Software Engineer</td>
 <td>K.R. Mangalam</td>
@@ -77,8 +73,6 @@ Building backend systems, developer tools, and AI agents.
 <td>Academic management system for students, courses and admins, using Next.js, Drizzle ORM and Cloudflare R2</td>
 <td align="center">-</td>
 </tr>
-</tbody>
-<tbody>
 <tr>
 <td>Open Source Developer</td>
 <td><a href="https://github.com/plone">Plone</a></td>
