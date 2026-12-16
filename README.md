@@ -22,13 +22,16 @@ Building backend systems, developer tools, and AI agents.
 ## About Me
 
 - Software Developer @ **FOSSASIA** and **KalamDB**, with **1 year of experience** shipping production code
-- Google Summer of Code 2026 Contributor @ **FOSSASIA**, working on **Visdom**, the data visualization tool created by **Facebook AI Research (FAIR)**
+- **Google Summer of Code 2026** @ **FOSSASIA**, working on **Visdom**, created by **Facebook AI Research (FAIR)**
+- **ICPC Asia West Regionalist 2026**
 - **150+ merged pull requests** and **85,000+ lines added** to open-source projects used in **production**
-- Comfortable with **System Design** and **Low-Level Design**, from storage abstractions to event-driven services
+- **Codeforces Expert** (1694), with a best finish of **Rank 148** in Round 1131 (Div. 3) and **2000+ DSA problems** solved
+- Comfortable with **Distributed Systems**, **System Design**, and **Low-Level Design**, from storage to event-driven services
 - Strong interest in **Systems Engineering**, **Operating Systems**, and **Computer Networking**
-- **Competitive programmer:** Codeforces Expert (1694), ICPC Asia West Regionalist 2026, and 2000+ DSA problems solved
+- **AI agents:** multi-agent orchestration, tool calling, MCP, and evals
+- **3× NDA SSB Finalist** and **All India Rank 2000** in the IISER Aptitude Test 2024
 - B.Sc. Computer Science @ **BITS Pilani** (2025 - 2028)
-- Previously Civil Engineering @ **NIT Jalandhar** (2024 - 2025)
+- Previously Civil Engineering @ **NIT Jalandhar** (2024 - 2025), through JEE Main 2024
 
 ---
 
@@ -104,42 +107,40 @@ I also built the hyperparameter table for comparing runs and took the Python tes
 
 ## Projects
 
-### [Crafter](https://github.com/Manik-Khajuria-5/Crafter)
-
-AI-powered app builder that turns natural language prompts into working web apps. An autonomous coding agent creates the project, writes the code, runs commands, and fixes errors.
-
-### [Voxora](https://github.com/Manik-Khajuria-5/Voxora)
-
-Real-time voice AI agent platform for browser and phone, with streaming STT, LLM, and TTS, interruptible conversations, multi-agent orchestration, and long-term memory.
-
-### [Confluxio](https://github.com/Manik-Khajuria-5/Confluxio)
-
-Event-driven notification microservice built on Redis Streams and BullMQ priority queues. Workers send email via Resend with retries, backoff, and delivery tracking.
-
----
-
-## Achievements
-
-- **Google Summer of Code 2026:** Completed with FOSSASIA, working on Visdom, created by Facebook AI Research (Meta) ([final report](https://gist.github.com/Manik-Khajuria-5/234d41b76d3deb82b6dadc438cfbae04))
-- **ICPC:** Asia West Regionalist 2026
-- **Codeforces:** Expert, rated 1694, with a best finish of Rank 148 in Round 1131 (Div. 3)
-- **Problem solving:** 2000+ DSA problems solved, including 588 on LeetCode (112 Hard)
-- **NDA SSB:** 3× Finalist
-- **JEE Main 2024:** Secured a seat at NIT Jalandhar
-- **IISER Aptitude Test 2024:** All India Rank 2000
-
----
-
-## Engineering Focus
-
-- System Design and Low-Level Design
-- Competitive programming, data structures, and algorithms
-- Systems engineering, Operating Systems, and Computer Networking
-- Backend engineering and event-driven architecture
-- Databases, storage, and performance
-- AI agents: multi-agent orchestration, tool calling, MCP, and evals
-- RAG, embeddings, and vector search with pgvector
-- Outside engineering: digital marketing and SEO
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://crafter-swart.vercel.app"><img src="https://raw.githubusercontent.com/Manik-Khajuria-5/Manik-Khajuria-5/main/crafter.png" alt="Crafter home page" width="100%" /></a>
+<h3><a href="https://crafter-swart.vercel.app">Crafter</a></h3>
+<p><b>AI app builder</b></p>
+<p>Turns natural language prompts into working web apps. An autonomous coding agent creates the project, writes the code, runs commands, and fixes errors.</p>
+<p>
+<a href="https://crafter-swart.vercel.app"><img src="https://img.shields.io/badge/Live_Website-E0502A?style=for-the-badge" alt="Crafter live website" /></a>
+<a href="https://github.com/Manik-Khajuria-5/Crafter"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Crafter source code" /></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://voxora-six-hazel.vercel.app"><img src="https://raw.githubusercontent.com/Manik-Khajuria-5/Manik-Khajuria-5/main/voxora.png" alt="Voxora home page" width="100%" /></a>
+<h3><a href="https://voxora-six-hazel.vercel.app">Voxora</a></h3>
+<p><b>Real-time voice AI</b></p>
+<p>Voice agent platform for browser and phone, with streaming STT, LLM, and TTS, interruptible conversations, multi-agent orchestration, and long-term memory.</p>
+<p>
+<a href="https://voxora-six-hazel.vercel.app"><img src="https://img.shields.io/badge/Live_Website-007E85?style=for-the-badge" alt="Voxora live website" /></a>
+<a href="https://github.com/Manik-Khajuria-5/Voxora"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Voxora source code" /></a>
+</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/Manik-Khajuria-5/Confluxio">Confluxio</a></h3>
+<p><b>Event-driven notification microservice</b></p>
+<p>Built on Redis Streams and BullMQ priority queues. Workers send email via Resend with retries, backoff, and delivery tracking.</p>
+<p>
+<a href="https://github.com/Manik-Khajuria-5/Confluxio"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Confluxio source code" /></a>
+</p>
+</td>
+</tr>
+</table>
 
 ---
 
