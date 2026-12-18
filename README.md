@@ -45,46 +45,6 @@ Building backend systems, developer tools, and AI agents.
 
 ---
 
-## Experience
-
-<table>
-<thead>
-<tr><th align="left">Role</th><th align="left">Organization</th><th align="left">When</th><th align="left">Work</th><th>Merged PRs</th></tr>
-</thead>
-<tbody>
-<tr>
-<td>Software Developer</td>
-<td><a href="https://github.com/kalamdb/KalamDB">KalamDB</a></td>
-<td>Nov&nbsp;2026&nbsp;&#8209;&nbsp;Present</td>
-<td>Building the Python SDK for a realtime SQL database written in Rust, and fixing bugs in its SQL parsing and admin UI</td>
-<td align="center"><a href="https://github.com/kalamdb/KalamDB/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5">13</a></td>
-</tr>
-<tr>
-<td>GSoC 2026 Developer</td>
-<td><a href="https://github.com/fossasia/visdom">FOSSASIA</a></td>
-<td>Apr&nbsp;2026&nbsp;&#8209;&nbsp;Present</td>
-<td>Performance, async I/O and experiment tracking for Visdom, the ML visualization tool created by Facebook AI Research (Meta)</td>
-<td align="center"><a href="https://github.com/fossasia/visdom/pulls?q=is%3Apr+is%3Amerged+author%3AManik-Khajuria-5">120+</a></td>
-</tr>
-<tr>
-<td>Software Engineer</td>
-<td>K.R. Mangalam</td>
-<td>Mar&nbsp;2026&nbsp;&#8209;&nbsp;Apr&nbsp;2026</td>
-<td>Academic management system for students, courses and admins, using Next.js, Drizzle ORM and Cloudflare R2</td>
-<td align="center">-</td>
-</tr>
-<tr>
-<td>Open Source Developer</td>
-<td><a href="https://github.com/plone">Plone</a></td>
-<td>Dec&nbsp;2025&nbsp;&#8209;&nbsp;Feb&nbsp;2026</td>
-<td>Moved Volto components from React classes to functional components, plus fixes in plone.restapi</td>
-<td align="center"><a href="https://github.com/search?q=org%3Aplone+is%3Apr+is%3Amerged+author%3AManik-Khajuria-5&amp;type=pullrequests">19</a></td>
-</tr>
-</tbody>
-</table>
-
----
-
 ## GSoC 2026: Performance Engineering on Visdom
 
 Saving one large plot used to stall the server for everyone. I moved the disk work off the main thread over 15 PRs, then benchmarked the slow CPU paths and fixed them.
